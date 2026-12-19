@@ -1,1 +1,0 @@
-var e={setup:1500,monthly:2e3,perMeeting:150,minMonths:3},t=`https://formsubmit.co/ajax/liviopicard@gmail.com`;export{e as n,t};
